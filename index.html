@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123b66">
+<title>पीएम श्री शासकीय कन्या उच्चतर माध्यमिक विद्यालय, महेश्वर</title>
+<style>
+:root{--navy:#123b66;--blue:#1769aa;--gold:#f2b544;--ink:#1d2938;--muted:#667085;--bg:#f4f7fb;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+header{background:linear-gradient(120deg,#0c2d50,#1769aa);color:white;padding:22px 5vw 18px}
+.top{max-width:1120px;margin:auto;display:flex;gap:16px;align-items:center}.logo{width:68px;height:68px;border:2px solid #ffffff99;border-radius:50%;display:grid;place-items:center;font-size:28px;background:#ffffff18;flex:none}
+h1{font-size:clamp(20px,3vw,30px);line-height:1.3;margin:0 0 5px}.sub{margin:0;color:#e1edfa;font-size:14px}
+nav{background:#0a2745;color:white;position:sticky;top:0;z-index:5;box-shadow:0 3px 12px #0002}nav .inner{max-width:1120px;margin:auto;display:flex;gap:4px;overflow-x:auto;padding:8px 12px}
+nav button{border:0;background:transparent;color:white;padding:10px 13px;border-radius:8px;white-space:nowrap;font:inherit;cursor:pointer}nav button:hover,nav button.active{background:#ffffff20}
+main{max-width:1120px;margin:24px auto;padding:0 16px}.hero{border-radius:18px;overflow:hidden;background:linear-gradient(110deg,#0e3a67dd,#1769aa99),url('') center/cover,#174d7d;color:white;padding:clamp(26px,6vw,58px);min-height:240px;display:flex;flex-direction:column;justify-content:center}
+.hero h2{font-size:clamp(25px,4vw,40px);max-width:720px;line-height:1.25;margin:0 0 12px}.hero p{max-width:680px;margin:0;color:#eaf4ff}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.btn{border:0;border-radius:9px;padding:10px 15px;background:var(--blue);color:white;font:inherit;cursor:pointer}.btn.gold{background:var(--gold);color:#253044}.btn.light{background:#fff;color:var(--navy)}.btn.outline{background:transparent;border:1px solid #c8d5e3;color:var(--navy)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}.stat,.panel,.card{background:white;border:1px solid #e5eaf1;border-radius:14px;padding:18px;box-shadow:0 4px 16px #102a4308}.stat strong{display:block;color:var(--navy);font-size:23px}
+section{margin:28px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:14px}.section-head h2{margin:0;color:var(--navy);font-size:23px}.section-head p{margin:2px 0 0;color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.card h3{margin:8px 0 4px;color:var(--navy);font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}.thumb{width:100%;height:155px;object-fit:cover;border-radius:10px;background:#e8eef5}.placeholder{height:155px;border-radius:10px;background:linear-gradient(135deg,#e4edf7,#f8e9c8);display:grid;place-items:center;color:#42617e;font-size:42px}
+.page{display:none}.page.active{display:block}.notice{border-left:4px solid var(--gold);background:#fff8e8;padding:14px 16px;border-radius:8px;color:#604719}
+footer{margin-top:45px;background:#0a2745;color:#e7f0fa;padding:25px 5vw;text-align:center;font-size:14px}footer p{margin:4px}
+input,textarea,select{width:100%;padding:10px 12px;border:1px solid #cbd5e1;border-radius:8px;font:inherit;background:white}label{display:block;font-weight:600;margin:12px 0 5px}.formgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.formgrid .full{grid-column:1/-1}.item-actions{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}.small{font-size:12px;color:var(--muted)}.hidden{display:none!important}.adminbar{background:#edf5ff;border:1px solid #cfe1f4;border-radius:12px;padding:14px;margin-bottom:18px}
+@media(max-width:650px){.stats{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.formgrid .full{grid-column:auto}.top{align-items:flex-start}.logo{width:54px;height:54px}}
+</style></head>
+<body>
+<header><div class="top"><div class="logo" aria-hidden="true">✦</div><div><h1>पीएम श्री शासकीय कन्या उच्चतर माध्यमिक विद्यालय</h1><p class="sub">महेश्वर, जिला खरगोन, मध्य प्रदेश</p></div></div></header>
+<nav><div class="inner" id="nav">
+<button class="active" data-page="home">मुख्य पृष्ठ</button><button data-page="about">विद्यालय परिचय</button><button data-page="teachers">हमारे शिक्षक</button><button data-page="activities">गतिविधियाँ</button><button data-page="gallery">फोटो गैलरी</button><button data-page="videos">वीडियो</button><button data-page="news">समाचार</button><button data-page="student">विद्यार्थी कॉर्नर</button><button data-page="contact">संपर्क</button><button data-page="admin">एडमिन लॉगिन</button>
+</div></nav>
+<main>
+<div class="page active" id="home">
+<div class="hero"><h2>शिक्षा, संस्कार और सशक्तिकरण की ओर</h2><p>हमारे विद्यालय की शैक्षणिक गतिविधियों, उपलब्धियों, आयोजनों और छात्राओं की रचनात्मक प्रतिभा की झलक।</p><div class="actions"><button class="btn gold" onclick="showPage('about')">विद्यालय के बारे में</button><button class="btn light" onclick="showPage('gallery')">फोटो देखें</button></div></div>
+<div class="stats"><div class="stat"><strong id="teacherCount">0</strong>शिक्षक प्रोफाइल</div><div class="stat"><strong id="activityCount">0</strong>गतिविधियाँ / समाचार</div><div class="stat"><strong id="photoCount">0</strong>फोटो एवं वीडियो</div></div>
+<section><div class="section-head"><div><h2>विद्यालय की नवीन गतिविधियाँ</h2><p>विद्यालय में आयोजित कार्यक्रमों की झलक</p></div><button class="btn outline" onclick="showPage('activities')">सभी देखें</button></div><div class="grid" id="homeActivities"></div></section>
+<div class="notice">यह विद्यालय वेबसाइट का प्रारंभिक संस्करण है। आधिकारिक उपयोग से पहले विद्यालय प्रशासन की स्वीकृति एवं सही संपर्क विवरण जोड़ें।</div>
+</div>
+<div class="page" id="about"><section class="panel"><h2>विद्यालय परिचय</h2><p>पीएम श्री शासकीय कन्या उच्चतर माध्यमिक विद्यालय, महेश्वर में छात्राओं को गुणवत्तापूर्ण शिक्षा, सह-पाठ्यक्रम गतिविधियों, डिजिटल साक्षरता तथा सर्वांगीण विकास के अवसर उपलब्ध कराने का उद्देश्य है।</p><h3>हमारा उद्देश्य</h3><p>छात्राओं में ज्ञान, आत्मविश्वास, अनुशासन, वैज्ञानिक दृष्टिकोण और सामाजिक उत्तरदायित्व का विकास करना।</p><p class="small">विद्यालय का इतिहास, स्थापना वर्ष, कक्षाएँ, विषय-संकाय, सुविधाएँ और आधिकारिक विवरण विद्यालय से पुष्टि के बाद यहाँ जोड़े जा सकते हैं।</p></section></div>
+<div class="page" id="teachers"><section><div class="section-head"><div><h2>हमारे शिक्षक एवं कर्मचारी</h2><p>विद्यालय परिवार का परिचय</p></div></div><div class="grid" id="teacherList"></div></section></div>
+<div class="page" id="activities"><section><div class="section-head"><div><h2>विद्यालय गतिविधियाँ</h2><p>कार्यक्रम, प्रतियोगिताएँ और आयोजन</p></div></div><div class="grid" id="activityList"></div></section></div>
+<div class="page" id="gallery"><section><h2>फोटो गैलरी</h2><div class="grid" id="photoList"></div></section></div>
+<div class="page" id="videos"><section><h2>वीडियो गैलरी</h2><div class="grid" id="videoList"></div></section></div>
+<div class="page" id="news"><section><h2>समाचार एवं सूचनाएँ</h2><div class="grid" id="newsList"></div></section></div>
+<div class="page" id="student">
+<section><div class="section-head"><div><h2>विद्यार्थी कॉर्नर</h2><p>प्रवेश, परीक्षा, समय-सारणी और छात्राओं के लिए उपयोगी सामग्री</p></div></div>
+<div class="grid">
+<article class="card"><div class="placeholder">📝</div><h3>प्रवेश जानकारी</h3><p>प्रवेश प्रक्रिया, आवश्यक दस्तावेज और दिशा-निर्देश।</p><div id="admissionList"></div></article>
+<article class="card"><div class="placeholder">📊</div><h3>परीक्षा परिणाम</h3><p>विद्यालय द्वारा प्रकाशित परीक्षा परिणाम और संबंधित सूचनाएँ।</p><div id="resultList"></div></article>
+<article class="card"><div class="placeholder">📅</div><h3>समय-सारणी</h3><p>परीक्षा एवं कक्षा समय-सारणी।</p><div id="timetableList"></div></article>
+<article class="card"><div class="placeholder">📢</div><h3>महत्वपूर्ण सूचनाएँ</h3><p>छात्राओं के लिए आवश्यक घोषणाएँ और निर्देश।</p><div id="noticeList"></div></article>
+<article class="card"><div class="placeholder">🏅</div><h3>छात्राओं की उपलब्धियाँ</h3><p>प्रतियोगिताएँ, पुरस्कार और विशेष उपलब्धियाँ।</p><div id="achievementList"></div></article>
+<article class="card"><div class="placeholder">📚</div><h3>अध्ययन सामग्री</h3><p>अध्ययन हेतु उपयोगी नोट्स और सामग्री।</p><div id="studyList"></div></article>
+</div>
+<p class="small">परिणाम या छात्राओं की व्यक्तिगत जानकारी प्रकाशित करने से पहले विद्यालय की अनुमति लें।</p>
+</section></div>
+<div class="page" id="contact"><section class="panel"><h2>संपर्क जानकारी</h2><p><b>विद्यालय:</b> पीएम श्री शासकीय कन्या उच्चतर माध्यमिक विद्यालय, महेश्वर</p><p><b>स्थान:</b> महेश्वर, जिला खरगोन, मध्य प्रदेश</p><p class="small">आधिकारिक फोन नंबर, ईमेल और पूरा डाक पता विद्यालय प्रशासन की पुष्टि के बाद जोड़ें।</p></section></div>
+<div class="page" id="admin">
+<section class="panel" id="loginPanel"><h2>एडमिन लॉगिन</h2><p class="small">डेमो एडमिन पासवर्ड पहली बार स्वयं बनाएँ। यह प्रारंभिक संस्करण केवल इसी ब्राउज़र में डेटा रखता है।</p><label>पासवर्ड</label><input type="password" id="adminPass" placeholder="अपना एडमिन पासवर्ड दर्ज करें"><div class="actions"><button class="btn" onclick="login()">लॉगिन / पासवर्ड बनाएँ</button></div><p id="loginMsg" class="small"></p></section>
+<section class="panel hidden" id="dashboard"><div class="section-head"><div><h2>एडमिन डैशबोर्ड</h2><p>वेबसाइट की सामग्री जोड़ें और प्रबंधित करें</p></div><button class="btn outline" onclick="logout()">लॉगआउट</button></div>
+<div class="adminbar"><b>ध्यान दें:</b> यह अभी स्थानीय डेमो है। अपलोड की गई सामग्री केवल इसी ब्राउज़र/डिवाइस में दिखेगी, सार्वजनिक वेबसाइट पर नहीं। सार्वजनिक वेबसाइट के लिए सुरक्षित सर्वर/डेटाबेस और होस्टिंग जोड़नी होगी।</div>
+<div class="formgrid">
+<div><label>सामग्री का प्रकार</label><select id="kind"><option value="activity">गतिविधि</option><option value="news">समाचार</option><option value="teacher">शिक्षक प्रोफाइल</option><option value="photo">फोटो</option><option value="video">वीडियो</option><option value="admission">प्रवेश सूचना</option><option value="result">परीक्षा परिणाम</option><option value="timetable">समय-सारणी</option><option value="notice">महत्वपूर्ण सूचना</option><option value="achievement">छात्रा उपलब्धि</option><option value="study">अध्ययन सामग्री</option></select></div>
+<div><label>शीर्षक / नाम</label><input id="title" placeholder="शीर्षक या शिक्षक का नाम"></div>
+<div class="full"><label>विवरण</label><textarea id="description" rows="3" placeholder="संक्षिप्त जानकारी"></textarea></div>
+<div class="full"><label>फोटो / वीडियो फ़ाइल (वैकल्पिक)</label><input type="file" id="media" accept="image/*,video/*"></div>
+<div class="full"><button class="btn" onclick="addItem()">सहेजें</button></div>
+</div><hr style="border:0;border-top:1px solid #e5eaf1;margin:22px 0"><h3>जोड़ी गई सामग्री</h3><div id="adminItems"></div>
+</section></div>
+</main>
+<footer><p><b>पीएम श्री शासकीय कन्या उच्चतर माध्यमिक विद्यालय, महेश्वर</b></p><p>महेश्वर, जिला खरगोन, मध्य प्रदेश</p><p>© <span id="year"></span> विद्यालय वेबसाइट</p></footer>
+<script>
+const KEY='pmshree_maheshwar_items_v1', PASS='pmshree_maheshwar_admin_hash_v1';
+let items=[]; try{items=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){items=[]}
+let logged=false;
+function save(){try{localStorage.setItem(KEY,JSON.stringify(items));render()}catch(e){alert('ब्राउज़र स्टोरेज भर गया है। बड़ी वीडियो फ़ाइलों के बजाय YouTube लिंक या कम आकार की फोटो उपयोग करें।')}}
+function showPage(id){document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id===id));document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('active',x.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'});if(id==='admin'&&logged)renderAdmin()}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function card(x){let media=x.data?(x.type==='video'?`<video class="thumb" controls src="${x.data}"></video>`:`<img class="thumb" src="${x.data}" alt="">`):`<div class="placeholder">${x.type==='teacher'?'👩‍🏫':x.type==='video'?'▶':'✦'}</div>`;return `<article class="card">${media}<h3>${esc(x.title)}</h3><p>${esc(x.description||'')}</p></article>`}
+function list(id,arr){document.getElementById(id).innerHTML=arr.length?arr.map(card).join(''):'<div class="card"><p>अभी सामग्री जोड़ी नहीं गई है। एडमिन लॉगिन से सामग्री जोड़ें।</p></div>'}
+function render(){let t=items.filter(x=>x.type==='teacher'),a=items.filter(x=>x.type==='activity'),p=items.filter(x=>x.type==='photo'||x.type==='video');document.getElementById('teacherCount').textContent=t.length;document.getElementById('activityCount').textContent=a.length+items.filter(x=>x.type==='news').length;document.getElementById('photoCount').textContent=p.length;list('teacherList',t);list('activityList',a);list('photoList',items.filter(x=>x.type==='photo'));list('videoList',items.filter(x=>x.type==='video'));list('newsList',items.filter(x=>x.type==='news'));list('homeActivities',a.slice(-3).reverse());['admission','result','timetable','notice','achievement','study'].forEach(k=>{let el=document.getElementById(k+'List');if(el)el.innerHTML=items.filter(x=>x.type===k).map(x=>`<p><b>${esc(x.title)}</b><br><span class="small">${esc(x.description||'')}</span></p>`).join('')||'<p class="small">अभी कोई सूचना उपलब्ध नहीं है।</p>'})}
+async function hash(s){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+async function login(){let p=document.getElementById('adminPass').value;if(p.length<8){document.getElementById('loginMsg').textContent='कम से कम 8 अक्षरों का पासवर्ड रखें।';return}let h=await hash(p),old=localStorage.getItem(PASS);if(!old){localStorage.setItem(PASS,h);logged=true}else if(old===h){logged=true}else{document.getElementById('loginMsg').textContent='पासवर्ड सही नहीं है।';return}document.getElementById('loginPanel').classList.add('hidden');document.getElementById('dashboard').classList.remove('hidden');renderAdmin()}
+function logout(){logged=false;document.getElementById('dashboard').classList.add('hidden');document.getElementById('loginPanel').classList.remove('hidden');document.getElementById('adminPass').value=''}
+function addItem(){if(!logged)return;let type=document.getElementById('kind').value,title=document.getElementById('title').value.trim(),description=document.getElementById('description').value.trim(),file=document.getElementById('media').files[0];if(!title){alert('कृपया शीर्षक या नाम लिखें।');return}if(file&&file.size>2*1024*1024){alert('डेमो संस्करण में 2 MB से छोटी फ़ाइल चुनें। वीडियो के लिए YouTube लिंक बेहतर रहेगा।');return}let finish=data=>{items.push({id:Date.now(),type,title,description,data:data||''});save();document.getElementById('title').value='';document.getElementById('description').value='';document.getElementById('media').value='';};if(file){let r=new FileReader();r.onload=()=>finish(r.result);r.readAsDataURL(file)}else finish('')}
+function renderAdmin(){document.getElementById('adminItems').innerHTML=items.length?items.map(x=>`<div class="adminbar"><b>${esc(x.title)}</b> <span class="small">(${esc(x.type)})</span><div class="small">${esc(x.description)}</div><div class="item-actions"><button class="btn outline" onclick="removeItem(${x.id})">हटाएँ</button></div></div>`).join(''):'<p class="small">अभी कोई सामग्री नहीं है।</p>'}
+function removeItem(id){if(confirm('क्या यह सामग्री हटानी है?')){items=items.filter(x=>x.id!==id);save();renderAdmin()}}
+document.getElementById('year').textContent=new Date().getFullYear();render();
+</script></body></html>
